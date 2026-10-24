@@ -3,6 +3,8 @@ from PyQt5.QtCore import QDataStream, QIODevice, QFile
 import math
 import re
 
+import utils.transport
+import utils.session
 otypeMap = {"G": "Nebula::NebGx",
 "GX": "Nebula::NebGx",
 "GC": "Nebula::NebGc",
